@@ -77,6 +77,7 @@
 - banchan-code/main/{hash}
 - banchan-code/soup/{hash}
 - banchan-code/side/{hash}
+- GET
 ```json=
 {
     "hash": "HBDEF",
