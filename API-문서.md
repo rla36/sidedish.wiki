@@ -74,9 +74,9 @@
 ```
 
 ## 상세페이지
-- banchan-code/main/{hash}
-- banchan-code/soup/{hash}
-- banchan-code/side/{hash}
+- banchan-code/main/{id}
+- banchan-code/soup/{id}
+- banchan-code/side/{id}
 - GET
 ```json=
 {
